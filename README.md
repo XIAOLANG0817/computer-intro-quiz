@@ -16,9 +16,11 @@
 
 **GitHub Pages 是纯静态托管，不能运行本地 Qwen 模型。** 在线版会保留 AI 面板入口并显示说明；需要 AI 讲解时，请使用完整本地 AI 版：
 
-1. 下载完整 AI 版 ZIP（约 508 MB，含 Qwen2.5-0.5B-Instruct 与 llama.cpp）
+1. 使用本地的 `计算机导论与程序设计_期中刷题网站_AI版.zip`（约 508 MB，含 Qwen2.5-0.5B-Instruct 与 llama.cpp）
 2. 解压后双击 `启动AI助教.bat`
 3. 浏览器打开 `http://127.0.0.1:8765/`
+
+> 模型文件约 469 MB，超过 GitHub 单文件 100 MB 限制，因此 **不放进 GitHub 仓库**；仓库只托管 `index.html / assets / data` 静态站点。
 
 ## 题库范围
 
