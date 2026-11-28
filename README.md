@@ -1,6 +1,8 @@
-# 计算机导论与程序设计 · 期中刷题舱
+﻿# 计算机导论与程序设计 · 期中刷题舱
 
-在线地址：**https://XIAOLANG0817.github.io/computer-intro-quiz/**
+在线地址：**https://xiaolang0817.github.io/computer-intro-quiz/**
+
+![首页预览](preview.png)
 
 在线静态版：**137 道题 / 10 种题型**，收录 2021、2023、2024 理论 1 / 理论 2 四套期中真题，另配 81 道按 29 个考点编写的预测题。
 

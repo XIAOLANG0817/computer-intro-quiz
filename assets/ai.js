@@ -136,7 +136,7 @@
         <div class="ai-welcome-card">
           <h4>GitHub Pages 在线版</h4>
           <p>题库、判分、错题本、搜索都可以正常使用。但静态托管不能运行本地 Qwen 模型，所以在线版不提供 AI 对话。</p>
-          <p style="margin-top:8px">需要 AI 讲解时，请下载 <b>完整 AI 版 ZIP</b>，在电脑上解压后双击 <b>启动AI助教.bat</b>；模型只在本机运行。</p>
+          <p style="margin-top:8px">需要 AI 讲解时，请使用你本地的 <b>完整 AI 版 ZIP</b>，在电脑上解压后双击 <b>启动AI助教.bat</b>；模型只在本机运行，GitHub 仓库只托管静态题库。</p>
           <div class="aw-tags"><span>静态站点</span><span>无需登录</span><span>本地 AI 请用完整版</span></div>
         </div>
       </div>`;
@@ -454,7 +454,7 @@
       aiMessages.push({ role: 'user', content: value, at: Date.now() });
       aiMessages.push({
         role: 'assistant',
-        content: '这是 GitHub Pages 在线静态版，不包含本地 Qwen 模型。\n\n题库、判分、错题本、搜索都可以正常使用；需要 AI 讲解，请下载完整 AI 版压缩包，在电脑上双击「启动AI助教.bat」运行。',
+        content: '这是 GitHub Pages 在线静态版，不包含本地 Qwen 模型。\n\n题库、判分、错题本、搜索都可以正常使用；需要 AI 讲解，请使用你本地的完整 AI 版压缩包，在电脑上双击「启动AI助教.bat」运行。GitHub 仓库只托管静态题库。',
         at: Date.now(),
         refs: ['在线版说明']
       });

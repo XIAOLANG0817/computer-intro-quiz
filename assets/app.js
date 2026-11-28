@@ -659,7 +659,7 @@
         <div class="hero-main">
           <span class="eyebrow">BUPT · 计算机导论与程序设计 · 期中复习</span>
           <h1>把期中考点，<br><em>刷成肌肉记忆。</em></h1>
-          <p class="lead">依据 chapter1–3 知识地图与 2021/2023/2024 四套期中真题整理。<b>${META.total} 道题</b>覆盖 10 种题型，每道真题都保留原卷题号；答完立刻看解析，错题自动归档。${IS_ONLINE ? '<br><span style="color:#fbbf24;font-weight:600">当前是 GitHub Pages 在线版：题库、判分、错题本可用；本地 Qwen AI 需下载完整 AI 版在电脑运行。</span>' : ''}</p>
+          <p class="lead">依据 chapter1–3 知识地图与 2021/2023/2024 四套期中真题整理。<b>${META.total} 道题</b>覆盖 10 种题型，每道真题都保留原卷题号；答完立刻看解析，错题自动归档。${IS_ONLINE ? '<br><span style="color:#fbbf24;font-weight:600">当前是 GitHub Pages 在线版：题库、判分、错题本可用；本地 Qwen AI 需使用完整 AI 版在电脑运行。</span>' : ''}</p>
           <div class="hero-actions">
             <button class="btn primary lg" data-action="smart-start">${icon('zap')} 开始今日训练</button>
             <a class="btn ghost lg" href="#/papers">${icon('file')} 刷整卷真题</a>
